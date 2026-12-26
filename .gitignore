@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+~$*
+.venv/
+.ipynb_checkpoints/
+Thumbs.db
+desktop.ini
+.DS_Store
