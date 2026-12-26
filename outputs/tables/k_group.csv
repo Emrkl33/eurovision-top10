@@ -1,0 +1,6 @@
+variable,group,shapiro_resid,levene,test,stat,p,epsilon_sq,posthoc_sig,medians
+ly_final_vote,region,1.0576204017357157e-16,0.08429727146193866,Kruskal-Wallis,10.729270141945777,0.029781193529333387,0.014048580672120621,Eastern>Balkan,"{'Balkan': 0.111, 'Eastern': 0.381, 'Mediterranean': 0.229, 'Nordic-Baltic': 0.244, 'Western': 0.133}"
+loudness,region,5.252460277618332e-15,0.11509096755668206,Kruskal-Wallis,8.29941559625081,0.08120586354408826,0.010435474748181578,Nordic-Baltic>Western,"{'Balkan': -10.165, 'Eastern': -9.859, 'Mediterranean': -9.878, 'Nordic-Baltic': -9.144, 'Western': -10.383}"
+ly_sf_vote,semi_final,3.399302382122346e-10,0.00040664340478473323,Kruskal-Wallis,75.1430664558197,4.818262341442319e-17,0.1520645872262364,SF1>Auto; SF2>Auto,"{'Auto': 0.0, 'SF1': 0.692, 'SF2': 0.65}"
+total_words,language,1.5724571348416458e-05,0.7286369643372382,Kruskal-Wallis,71.91025179410762,2.4259800591602573e-16,0.16845843805809066,English>Mixed; English>Non-English; Mixed>Non-English,"{'English': 250.0, 'Mixed': 195.5, 'Non-English': 186.0}"
+spectral_energy,semi_final,1.5292167781841166e-09,0.538819225853608,Kruskal-Wallis,2.018699746635093,0.3644558450363352,4.36909968109652e-05,,"{'Auto': 0.033, 'SF1': 0.034, 'SF2': 0.035}"
