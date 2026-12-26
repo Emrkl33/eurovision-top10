@@ -1,0 +1,76 @@
+{
+  "cleaning": {
+    "raw_rows": 646,
+    "raw_cols": 194,
+    "duplicate_rows": 0,
+    "duplicate_country_year": 0,
+    "repeated_titles": 18,
+    "zero_replay_heatmap": 28,
+    "zero_comments": 4,
+    "zero_ly_final": 247,
+    "over_3_min": 139,
+    "language_strings": 93
+  },
+  "n_train": 484,
+  "n_test": 162,
+  "top10_train": 120,
+  "top10_test": 40,
+  "top10_rate": 0.2476780185758514,
+  "missing_cell_pct_all": 6.079854809437387,
+  "missing_cell_pct_affected": 12.593984962406019,
+  "complete_rows_pct": 19.659442724458202,
+  "high_corr": [
+    [
+      "ly_final_vote",
+      "ly_final_recip",
+      0.9399172095284117
+    ],
+    [
+      "type_token_ratio",
+      "compression_ratio",
+      -0.8562937265831896
+    ],
+    [
+      "ly_sf_vote",
+      "ly_sf_recip",
+      0.824775507506532
+    ],
+    [
+      "dissonance",
+      "spectral_centroid",
+      0.7955462529783744
+    ],
+    [
+      "total_words",
+      "compression_ratio",
+      0.7620700453449832
+    ],
+    [
+      "anger",
+      "fear",
+      0.6785265262425932
+    ],
+    [
+      "danceability",
+      "onset_rate",
+      0.6499321026745808
+    ],
+    [
+      "total_words",
+      "type_token_ratio",
+      -0.6024816854330567
+    ]
+  ],
+  "little_all": [
+    2048.789763061813,
+    1965,
+    0.09198375336077018
+  ],
+  "little_mcar_only": [
+    83.65658177085574,
+    80,
+    0.36793549449175267
+  ],
+  "topic_love_before": 0.38995215311004783,
+  "topic_love_after": 0.3925619834710744
+}

@@ -1,0 +1,75 @@
+{
+  "diagnostics": {
+    "features": [
+      "length_s",
+      "dynamic_complexity",
+      "fear",
+      "dissonance",
+      "chords_strength",
+      "ly_final_recip",
+      "ly_sf_recip",
+      "vote_x_recip"
+    ],
+    "mcfadden": 0.09408396983483813,
+    "llr": 51.00594539772908,
+    "llr_p": 2.617155890270894e-08,
+    "aic": 509.1262104548424,
+    "hosmer_lemeshow": 5.783375179148358,
+    "hl_p": 0.6714822990154152,
+    "box_tidwell_p": {
+      "length_s": 0.3733601872563683,
+      "dynamic_complexity": 0.9768755935743131,
+      "fear": 0.07398504212889385,
+      "dissonance": 0.8761017966479943,
+      "chords_strength": 0.9070027248548496,
+      "ly_final_recip": 0.5255874842891299,
+      "ly_sf_recip": 0.0712582205666591,
+      "vote_x_recip": 0.8570435588416867
+    },
+    "max_vif_selected": 5.963542245001121,
+    "vif_all_infinite": 3,
+    "vif_all_over_10": 10,
+    "cooks_over_4n": 31,
+    "cooks_max": 0.018700559774015003,
+    "max_sign_flips_without_influential": 1,
+    "refit_params": {
+      "const": -1.6051124886698884,
+      "length_s": 0.6425405570167939,
+      "dynamic_complexity": 0.33352495995832354,
+      "fear": -0.11529013172086197,
+      "dissonance": -0.053237332556361455,
+      "chords_strength": -0.2574138275215164,
+      "ly_final_recip": 0.5217066830566492,
+      "ly_sf_recip": -0.34279754597305356,
+      "vote_x_recip": 0.26664426104868016
+    },
+    "intercept": -1.241091469629003
+  },
+  "sensitivity": {
+    "Main ridge model (PMM)": {
+      "cv_auc": 0.6509572072072072,
+      "test_auc": 0.6536885245901639
+    },
+    "Median/mode imputation": {
+      "cv_auc": 0.6640171421421421,
+      "test_auc": 0.6309426229508196
+    },
+    "Complete data (no gaps created)": {
+      "cv_auc": 0.6478853853853852,
+      "test_auc": 0.6577868852459016
+    },
+    "+ post-contest YouTube metrics": {
+      "cv_auc": 0.790309059059059,
+      "test_auc": 0.7256147540983606
+    },
+    "Temporal split (train 2008-21, test 2022-24)": {
+      "cv_auc": 0.6425023452157598,
+      "test_auc": 0.7448412698412699
+    },
+    "30 random splits": {
+      "mean": 0.6707103825136614,
+      "min": 0.5616803278688525,
+      "max": 0.7532786885245901
+    }
+  }
+}

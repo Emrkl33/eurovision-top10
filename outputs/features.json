@@ -1,0 +1,97 @@
+{
+  "n_encoded": 39,
+  "events_per_variable": 3.076923076923077,
+  "selected": {
+    "Filter (F + MI)": [
+      "anger",
+      "chords_strength",
+      "danceability",
+      "dissonance",
+      "fear",
+      "length_s",
+      "ly_final_recip",
+      "ly_final_vote",
+      "valence",
+      "vote_strength",
+      "vote_x_recip",
+      "words_per_s"
+    ],
+    "Wrapper (RFE)": [
+      "chords_strength",
+      "dynamic_complexity",
+      "key_scale_minor",
+      "language_Mixed",
+      "length_s",
+      "ly_final_recip",
+      "ly_sf_recip",
+      "region_Eastern",
+      "region_Mediterranean",
+      "region_Nordic-Baltic",
+      "region_Western",
+      "vote_x_recip"
+    ],
+    "Embedded (Lasso)": [
+      "chords_strength",
+      "dissonance",
+      "dynamic_complexity",
+      "fear",
+      "joy",
+      "length_s",
+      "ly_final_recip",
+      "ly_sf_recip",
+      "vote_x_recip"
+    ]
+  },
+  "consensus": [
+    "length_s",
+    "dynamic_complexity",
+    "fear",
+    "dissonance",
+    "chords_strength",
+    "ly_final_recip",
+    "ly_sf_recip",
+    "vote_x_recip"
+  ],
+  "pca": {
+    "var_pc1_2": 0.3529631738545298,
+    "n_kaiser": 10,
+    "n80": 11,
+    "n90": 14,
+    "p": 29,
+    "top_loadings": {
+      "PC1": [
+        "energy_dance",
+        "danceability",
+        "onset_rate",
+        "words_per_s",
+        "total_words"
+      ],
+      "PC2": [
+        "vote_strength",
+        "ly_final_vote",
+        "vote_x_recip",
+        "ly_final_recip",
+        "ly_sf_vote"
+      ],
+      "PC3": [
+        "valence",
+        "joy",
+        "sadness",
+        "fear",
+        "compression_ratio"
+      ],
+      "PC4": [
+        "chords_changes_rate",
+        "chords_strength",
+        "compression_ratio",
+        "dissonance",
+        "valence"
+      ]
+    }
+  },
+  "best_tsne": 30,
+  "best_umap": [
+    15,
+    0.0
+  ]
+}
