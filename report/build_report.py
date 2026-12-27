@@ -59,12 +59,6 @@ s0 = doc.sections[0]
 s0.page_width, s0.page_height = Inches(8.27), Inches(11.69)
 s0.top_margin, s0.bottom_margin = Inches(.7), Inches(.75)
 s0.left_margin = s0.right_margin = Inches(.62)
-s0.footer_distance = Inches(.35)
-fp = s0.footer.paragraphs[0]
-fp.alignment = AL.CENTER
-fld = OxmlElement("w:fldSimple")
-fld.set(qn("w:instr"), "PAGE")
-fp._p.append(fld)
 hy = OxmlElement("w:autoHyphenation")
 hy.set(qn("w:val"), "true")
 anchor = doc.settings.element.find(qn("w:defaultTabStop"))
